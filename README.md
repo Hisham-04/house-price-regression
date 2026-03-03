@@ -20,3 +20,4 @@ Linear Regression (Scikit-learn)
 
 ## Conclusion
 House price is highly correlated with square footage.
+Dataset available on Kaggle: https://www.kaggle.com/datasets/prokshitha/home-value-insights
