@@ -1,9 +1,9 @@
 # House Price Prediction - Linear Regression
 
-##Project Overview
+## Project Overview
 This project predicts house prices using Linear Regression.
 
-##Features Used
+## Features Used
 - Square Footage
 - Number of Bedrooms
 - Year Built
